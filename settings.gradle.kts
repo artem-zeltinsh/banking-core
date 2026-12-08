@@ -1,1 +1,1 @@
-rootProject.name = "banking-application"
+rootProject.name = "banking-core"

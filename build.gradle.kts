@@ -2,7 +2,7 @@ plugins {
     id("java")
 }
 
-group = "org.lotus.edu"
+group = "org.lotus.edu.banking"
 version = "1.0-SNAPSHOT"
 
 repositories {
